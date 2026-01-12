@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Book Table</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>🍽 SpiceBite</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="booking.html">Book Table</a>
+    <a href="dashboard.html">Dashboard</a>
+  </nav>
+</header>
+
+<section class="card">
+  <h2>Reserve Table</h2>
+
+  <form onsubmit="return saveBooking()">
+    <input type="text" id="name" placeholder="Full Name">
+    <input type="tel" id="phone" placeholder="Mobile Number">
+    <input type="number" id="people" placeholder="No. of Guests">
+    <input type="date" id="date">
+    <input type="time" id="time">
+    <button type="submit">Confirm Booking</button>
+  </form>
+
+  <p id="msg"></p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
